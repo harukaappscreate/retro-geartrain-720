@@ -1,0 +1,25 @@
+Refs,Qty,Value,Package,Manufacturer,MPN,Side,Source,Notes
+J1,1,"USB-C, vertical",USB_C_GCT_USB4145-03-0230-C,GCT,USB4145-03-0230-C,bottom,DigiKey https://www.digikey.com.mx/en/products/detail/gct/USB4145-03-0230-C/16649096,"Vertical, shell stakes of 2.30 mm for a board of 1.6 mm"
+R1 R2,2,5.1k,R_0603_1608Metric,YAGEO,RC0603FR-075K1L,bottom,DigiKey https://www.digikey.com/en/products/detail/yageo/RC0603FR-075K1L/727268,
+U1,1,USBLC6-2SC6,SOT-23-6,STMicroelectronics,USBLC6-2SC6,bottom,DigiKey https://www.digikey.com/product-detail/en/USBLC6-2SC6/497-5235-1-ND/1121688,
+F1,1,PTC 1.1A 16V,Fuse_1812_4532Metric,Bourns,MF-MSMF110/16X-2,bottom,DigiKey https://www.digikey.com/en/products/detail/bourns-inc/MF-MSMF110-16X-2/26779931,
+D1,1,SMF5.0A,D_SMF,Littelfuse,SMF5.0A,bottom,LCSC https://www.lcsc.com/product-detail/C151296.html,
+C1 C3 C5 C6 C16,5,10u 10V,C_0805_2012Metric,YAGEO,CC0805KRX5R6BB106,bottom,DigiKey https://www.digikey.com/en/products/detail/yageo/CC0805KRX5R6BB106/5884181,
+U2 U3,2,AP2112K-3.3,SOT-23-5,Diodes Incorporated,AP2112K-3.3TRG1,bottom,DigiKey https://www.digikey.co.uk/en/products/detail/diodes-incorporated/AP2112K-3.3TRG1/AP2112K-3.3TRG1DICT-ND/4505257,
+C2 C4 C8,3,1u,C_0603_1608Metric,Samsung Electro-Mechanics,CL10B105KA8NNNC,bottom,LCSC https://www.lcsc.com/product-detail/C29936.html,
+U4,1,ESP32-S3-WROOM-1-N16R8,ESP32-S3-WROOM-1_no_radio,Espressif,ESP32-S3-WROOM-1-N16R8,bottom,DigiKey https://www.digikey.com/en/products/detail/espressif-systems/ESP32-S3-WROOM-1-N16R8/16162642,
+C7 C9 C15 C18 C19 C20 C21,7,100n,C_0603_1608Metric,KEMET,C0603C104K4RACTU,bottom,DigiKey https://digikey.com/product-detail/en/C0603C104K4RACTU/399-1096-1-ND/411371,
+R3 R4 R7 R8 R9 R10 R11,7,10k,R_0603_1608Metric,YAGEO,RC0603FR-0710KL,bottom,DigiKey https://digikey.com/product-detail/en/RC0603FR-0710KL/311-10.0KHRDKR-ND/732774,
+SW1 SW2,2,button,SW_SPST_TL3342,E-Switch,TL3342F160QG,bottom,Mouser https://nl.mouser.com/en/ProductDetail/E-Switch/TL3342F160QG,
+U5,1,RV-3032-C7,MicroCrystal_C7_3.2x1.5mm,Micro Crystal,RV-3032-C7 TA-QC,bottom,DigiKey https://azcus.digikey.com/en/products/detail/micro-crystal-ag/RV-3032-C7-32-768KHZ-2-5PPM-TA-QC/16273061,Clock chip with its own crystal inside
+R5 R6,2,4.7k,R_0603_1608Metric,YAGEO,RC0603FR-074K7L,bottom,DigiKey https://www.digikey.com/en/products/detail/yageo/RC0603FR-074K7L/727212,
+C10,1,0.22F 5.5V,Eaton_KR-5R5H_D11.5mm_P10mm,Eaton,KR-5R5H224-R,bottom,DigiKey https://www.digikey.co.uk/en/products/detail/eaton-electronics-division/KR-5R5H224-R/1556247,"Through-hole, lies flat. Mind the + sign"
+SW3,1,"crown, 24 steps",Bourns_PEC12R-2x17F-Sxxxx,Bourns,PEC12R-2217F-S0024,bottom,DigiKey https://www.digikey.at/en/products/detail/bourns-inc/PEC12R-2217F-S0024/4499642,"Through-hole. The shaft points away from the board, over its edge"
+C11 C12 C13 C14,4,10n,C_0603_1608Metric,YAGEO,CC0603KRX7R9BB103,bottom,LCSC https://www.lcsc.com/product-detail/C100042.html,
+U6,1,DRV8833PWPR,HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm,Texas Instruments,DRV8833PWPR,bottom,DigiKey https://www.digikey.ca/en/products/detail/texas-instruments/DRV8833PWPR/2743171,
+C17,1,2.2u 16V,C_0603_1608Metric,Samsung Electro-Mechanics,CL10A225KO8NNNC,bottom,LCSC https://www.lcsc.com/product-detail/C23630.html,
+R12,1,100k,R_0603_1608Metric,YAGEO,RC0603FR-07100KL,bottom,LCSC https://www.lcsc.com/product-detail/C14675.html,
+U7 U8,2,DRV5055A3,SOT-23,Texas Instruments,DRV5055A3QDBZR,bottom,DigiKey https://www.digikey.ca/en/products/detail/texas-instruments/DRV5055A3QDBZR/8567409,
+U9 U10,2,DRV5055A1,SOT-23,Texas Instruments,DRV5055A1QDBZR,bottom,DigiKey https://www.digikey.ca/en/products/detail/texas-instruments/DRV5055A1QDBZR/8567407,
+R13,1,100R,R_0603_1608Metric,YAGEO,RC0603FR-07100RL,bottom,LCSC https://www.lcsc.com/product-detail/C105588.html,
+R14,1,1k,R_0603_1608Metric,YAGEO,RC0603FR-071KL,bottom,Mouser https://www.mouser.com/es/ProductDetail/YAGEO/RC0603FR-071KL,

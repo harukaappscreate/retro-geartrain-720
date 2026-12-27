@@ -1,0 +1,12 @@
+[package]
+name = "geartrain-movement"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "From the time of day to the currents in the board. Knows neither the ESP32 nor the browser"
+
+[dependencies]
+
+[dev-dependencies]
+geartrain-bench = { path = "../bench" }
+serde_json = "1"

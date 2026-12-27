@@ -1,0 +1,28 @@
+(footprint "Hole_2.3mm"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Hole of 2.3 mm without copper")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp c982a386-244d-4a72-8176-e473f0f46576))
+  (fp_text value "Hole_2.3mm"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 7b79434d-f92c-45da-84f3-98c3302abde9))
+  (pad "" np_thru_hole circle
+    (at 0 0)
+    (size 2.3 2.3)
+    (drill 2.3)
+    (layers "*.Cu" "*.Mask")
+    (tstamp cc8c80d0-8c14-4c9f-9587-903bdd6f34d6)))

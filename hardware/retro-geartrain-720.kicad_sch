@@ -1,0 +1,434 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "9c6ab710-4a08-4720-8ede-24428a013fda")
+  (paper "A3")
+  (title_block
+    (title "RETRO GEARTRAIN 720")
+    (date "2026-12-28")
+    (rev "0.1")
+    (company "haruka_apps")
+    (comment 1 "Retro Board Jam 2026 entry - not built, not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols)
+  (sheet
+    (at 35 60)
+    (size 88 34)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 236 214 1))
+    (uuid "d3b9c9d9-a754-4c3e-9f33-44d507b07fa3")
+    (property "Sheetname" "Power"
+      (at 35 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-geartrain-720-power.kicad_sch"
+      (at 35 94.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda"
+          (page "2")))))
+  (sheet
+    (at 165 60)
+    (size 88 44)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 222 236 255 1))
+    (uuid "0c68ec55-41dc-477f-ba17-fea535c3212d")
+    (property "Sheetname" "MCU"
+      (at 165 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-geartrain-720-mcu.kicad_sch"
+      (at 165 104.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda"
+          (page "3")))))
+  (sheet
+    (at 300 60)
+    (size 88 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 244 204 1))
+    (uuid "22527dbd-a43e-4740-a04d-45f265aec90a")
+    (property "Sheetname" "Clock chip and crown"
+      (at 300 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-geartrain-720-time.kicad_sch"
+      (at 300 100.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda"
+          (page "4")))))
+  (sheet
+    (at 165 132)
+    (size 88 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 226 244 226 1))
+    (uuid "01f282cb-7627-470a-94d1-38affd22bb42")
+    (property "Sheetname" "Motor"
+      (at 165 131.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-geartrain-720-motor.kicad_sch"
+      (at 165 172.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda"
+          (page "5")))))
+  (sheet
+    (at 300 132)
+    (size 88 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 226 226 1))
+    (uuid "eeb1c97e-fe19-42a2-85b9-4cdffe55088b")
+    (property "Sheetname" "Sensors"
+      (at 300 131.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-geartrain-720-sensors.kicad_sch"
+      (at 300 172.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda"
+          (page "6")))))
+  (text "USB-C, 5 V (power and USB of the ESP32-S3)"
+    (at 38 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "e96f25be-4aa9-468d-868e-8f0a2701054d"))
+  (text "ESD, PTC 1.1 A, surge diode"
+    (at 38 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "30da647f-c150-45bb-b0ff-eacc17ac427c"))
+  (text "2 x AP2112K: 3.3 V for the brain,"
+    (at 38 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "a7848d3c-070b-4347-b15b-8b559edc36b5"))
+  (text "3.3 V only for the motor"
+    (at 38 83.1 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "5b16ec82-79d5-4b2f-a085-3a767e610a79"))
+  (text "ESP32-S3-WROOM-1-N16R8"
+    (at 168 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "ada1499c-2d1e-46fa-a559-73d6a5690372"))
+  (text "From the time to the place of the cage,"
+    (at 168 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "5f3fbe38-68d9-4c96-bdd9-33f37674be56"))
+  (text "from there to the current in two windings."
+    (at 168 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "cc1de7eb-c143-4b31-9b1f-6917364716a7"))
+  (text "No radio is used"
+    (at 168 83.1 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "8fe12ccc-dd6b-44c1-8361-25f299f400ab"))
+  (text "RV-3032-C7, keeps the time without power"
+    (at 303 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "ad661d29-e7f6-48c3-9f36-af4d75942c99"))
+  (text "0.22 F, charged by the clock chip itself"
+    (at 303 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "fa0301b3-5cda-4263-a927-610d7480b197"))
+  (text "Crown: encoder with push switch"
+    (at 303 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "61592000-4ddc-492d-8379-45d1988da71e"))
+  (text "The motor is the board: two windings of"
+    (at 168 139.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "35b1fb4d-9a88-4d19-9eca-d6da9c15ee8a"))
+  (text "16 turns, 10 poles, 3.4 m each"
+    (at 168 144.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "365b642d-8577-4fd2-8588-770669932c4f"))
+  (text "DRV8833, two bridges, PWM above 20 kHz"
+    (at 168 149.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "2411a9bb-15ba-4f44-9e8e-8973c49eb731"))
+  (text "DRV5055A3 x 2: magnets of the cage"
+    (at 303 139.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "a7fe9617-04a4-4bf4-a13a-07908d870849"))
+  (text "DRV5055A1: mark of the minute wheel"
+    (at 303 144.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "815b9d73-73fc-4aa5-a087-dfa273ba3786"))
+  (text "DRV5055A1 on the dial: mark of the hour wheel,"
+    (at 303 149.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "91678e36-ff3d-46d7-8351-34af9477829a"))
+  (text "its three wires are the metal pillars"
+    (at 303 155.1 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "a668eaa8-9204-4aa0-8afe-b414b63ab229"))
+  (polyline
+    (pts
+      (xy 123 77)
+      (xy 165 77))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "c41678d4-784e-4dde-bd24-9a19111d14e0"))
+  (polyline
+    (pts
+      (xy 162.7489 78.0874)
+      (xy 165 77)
+      (xy 162.7489 75.9126))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "feb95f71-ca6d-4d2f-acd8-39defa4af2f9"))
+  (text "3V3, 5V0, USB"
+    (at 134 76 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "0249793b-bbc8-4820-a680-a6b60b3be712"))
+  (polyline
+    (pts
+      (xy 300 80)
+      (xy 253 80))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "85bec1ec-bc88-4b2c-93e9-a44116ee8670"))
+  (polyline
+    (pts
+      (xy 255.2511 78.9126)
+      (xy 253 80)
+      (xy 255.2511 81.0874))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "2cd2d83b-8e5d-4368-b1c6-1739e1e35936"))
+  (text "I2C, crown"
+    (at 264 78 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "98c663d6-72af-4fa8-9c52-81eba64965bc"))
+  (polyline
+    (pts
+      (xy 209 104)
+      (xy 209 132))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "b0689224-2068-4f6c-a6f1-5d27ff190b03"))
+  (polyline
+    (pts
+      (xy 207.9126 129.7489)
+      (xy 209 132)
+      (xy 210.0874 129.7489))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "5c4e172c-d2f6-4d28-96b5-750ddcf91006"))
+  (text "4 x PWM"
+    (at 212 119 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "46497952-d42d-4df7-9ddd-be121a692b99"))
+  (polyline
+    (pts
+      (xy 79 94)
+      (xy 165 148))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "c406cb4f-cf80-4561-b4a8-ce21a50ec15d"))
+  (polyline
+    (pts
+      (xy 162.5153 147.7238)
+      (xy 165 148)
+      (xy 163.6718 145.882))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "b502d301-bf65-4aa1-b599-523c3964a2df"))
+  (text "3V3M"
+    (at 120 117 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "20eb2dda-0cdf-4e4a-95a9-4efd16445c22"))
+  (polyline
+    (pts
+      (xy 320 132)
+      (xy 253 100))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "2af25b76-5a46-416f-a218-d9de70d93d43"))
+  (polyline
+    (pts
+      (xy 255.5 99.9889)
+      (xy 253 100)
+      (xy 254.5627 101.9514))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "a02e2191-e7c3-4d0b-9380-2d6548b64631"))
+  (text "4 x ADC"
+    (at 292 115 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "ea69e2fd-9c99-4409-877d-015218e479cd"))
+  (text "RETRO GEARTRAIN 720"
+    (at 35 30 0)
+    (effects
+      (font
+        (size 4 4) bold)
+      (justify left bottom))
+    (uuid "1465754b-1dd7-4989-bc73-6bb6a916ae97"))
+  (text "A clock whose gears, hands and motor are circuit boards.  (rev 0.1, 2026-12-28)"
+    (at 35 37 0)
+    (effects
+      (font
+        (size 2 2))
+      (justify left bottom))
+    (uuid "25e02032-5194-44a4-957a-ab396713fdd8"))
+  (text "Not built, not tested. No warranty."
+    (at 35 200 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "e07975bc-b114-4e00-b220-17c4c7bbab46"))
+  (text "L1 and L2 are not parts: they are the windings in the copper of the main board. A is on the front, B on the back."
+    (at 35 205.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "2c041b87-f47b-40a6-a51d-3f798ebd8685"))
+  (text "The dial is another board. GND_DIAL, 3V3_DIAL and HOUR_DIAL are joined to GND, 3V3_PIL and HOUR_PIL by three metal pillars."
+    (at 35 211 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "ec6a4efa-c602-4c29-a24b-92c47796445c"))
+  (text "The driver sleeps until the program wakes it (100k to GND). The crown needs PEC12R-2xxx: its shaft is parallel to the board."
+    (at 35 216.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "acbafd6c-2cd9-437e-b804-6b3d1ccc31c7"))
+  (sheet_instances
+    (path "/"
+      (page "1"))))

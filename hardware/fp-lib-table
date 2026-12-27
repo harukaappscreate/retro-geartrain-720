@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "GearParts")(type "KiCad")(uri "${KIPRJMOD}/lib/GearParts.pretty")(options "")(descr "RETRO GEARTRAIN 720"))
+)

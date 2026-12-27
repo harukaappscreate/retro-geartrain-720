@@ -1,0 +1,46 @@
+(footprint "Pillar_M3"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Plated hole of 3.1 mm with a gold ring on both sides, for a metal pillar M3 x 15 mm (Harwin R30-1011502) that also carries a wire")
+  (attr exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -4.6)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 7950db16-ded6-4968-9c10-04f1bbc00c02))
+  (fp_text value "Pillar_M3"
+    (at 0 4.6)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 0e211813-7568-48eb-9c71-d079248d46b9))
+  (pad "1" thru_hole circle
+    (at 0 0)
+    (size 7.2 7.2)
+    (drill 3.1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 5ebd6f59-6b1b-4430-aa6c-b80be6a17ae8))
+  (fp_circle
+    (center 0 0)
+    (end 3.7 0)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill none)
+    (layer "F.CrtYd")
+    (tstamp 8d0b70d3-96a4-4cbf-9a09-c1eec408cd4f))
+  (fp_circle
+    (center 0 0)
+    (end 3.7 0)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill none)
+    (layer "B.CrtYd")
+    (tstamp e006cea1-9a26-4537-a061-4e38a2a3efd1)))

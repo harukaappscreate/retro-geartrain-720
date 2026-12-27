@@ -1,0 +1,133 @@
+(footprint "MicroCrystal_C7_3.2x1.5mm"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Micro Crystal C7 ceramic package, 3.2 x 1.5 x 0.8 mm, 8 pads, pitch 0.9 mm")
+  (attr smd)
+  (fp_text reference "REF**"
+    (at 0 -2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 3426b76f-1896-419d-b41a-0beec5f91442))
+  (fp_text value "MicroCrystal_C7_3.2x1.5mm"
+    (at 0 2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 9b26a837-7a7e-4a30-94ba-459d4b1ba42c))
+  (pad "1" smd rect
+    (at -1.35 0.6)
+    (size 0.5 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 033fc84a-27ca-402b-b619-7596bf54589c))
+  (pad "2" smd rect
+    (at -0.45 0.6)
+    (size 0.5 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp c4aed82d-dcbb-4253-b166-f232bf76dbb3))
+  (pad "3" smd rect
+    (at 0.45 0.6)
+    (size 0.5 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 78ef9140-159b-4cec-b618-3d0e70fc8fcb))
+  (pad "4" smd rect
+    (at 1.35 0.6)
+    (size 0.5 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp da356059-9b67-4b60-9257-b9520857b264))
+  (pad "8" smd rect
+    (at -1.35 -0.6)
+    (size 0.5 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 6c620caa-9db9-49c5-82e1-120f730410d1))
+  (pad "7" smd rect
+    (at -0.45 -0.6)
+    (size 0.5 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 5bf46335-4e52-4fb8-8d12-c9484c6a597d))
+  (pad "6" smd rect
+    (at 0.45 -0.6)
+    (size 0.5 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 7032ab57-ce2f-4e6e-8ff8-2806ffdd47a2))
+  (pad "5" smd rect
+    (at 1.35 -0.6)
+    (size 0.5 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 4bfa23ac-d3f6-4bb4-9ddf-44ac3f5ce186))
+  (fp_line
+    (start -1.6 -0.75)
+    (end 1.6 -0.75)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 8686150b-75b1-4470-bc3f-69837fd6db5b))
+  (fp_line
+    (start 1.6 -0.75)
+    (end 1.6 0.75)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 7007fea0-dd28-424f-80a6-2aa0ca888f6a))
+  (fp_line
+    (start 1.6 0.75)
+    (end -1.6 0.75)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp a0111890-2912-4a0c-aa4b-0161037ab6f3))
+  (fp_line
+    (start -1.6 0.75)
+    (end -1.6 -0.75)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp c57bc3a4-3fb8-4c73-b2af-334177a1ddee))
+  (fp_line
+    (start -1.85 -1.25)
+    (end 1.85 -1.25)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 5168b96f-27bb-4f65-92fd-ab338e7cd7d5))
+  (fp_line
+    (start 1.85 -1.25)
+    (end 1.85 1.25)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp b55c6a42-481e-4fcf-af74-959c61496b43))
+  (fp_line
+    (start 1.85 1.25)
+    (end -1.85 1.25)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 4f21c22e-87bd-4bbd-a97c-c38d3f4479e7))
+  (fp_line
+    (start -1.85 1.25)
+    (end -1.85 -1.25)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 14b3ae98-0c11-439f-bbb9-c6834d9a3896))
+  (model "${KIPRJMOD}/lib/GearParts.3dshapes/RV3032.wrl"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

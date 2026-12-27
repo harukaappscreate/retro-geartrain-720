@@ -1,0 +1,9 @@
+[package]
+name = "geartrain-bench"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "An imitated clock: windings, magnets, friction, play between the teeth, sensors. For the tests, the page and QEMU"
+
+[dependencies]
+geartrain-movement = { path = "../movement" }

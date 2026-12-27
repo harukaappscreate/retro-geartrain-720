@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RETRO GEARTRAIN 720</title>
+<meta name="description" content="A running clock whose gears, hands and motor are circuit boards. Take it apart, hold it, unplug it, and watch it find the time again.">
+<!-- RETRO GEARTRAIN 720, (c) 2026 haruka_apps, MIT License. three.js (c) 2010-2026 three.js authors, MIT License. DejaVu Serif, Bitstream Vera license. Everything is in this one file; it asks no other server for anything. -->
+<style>
+@font-face{font-family:Dial;src:url(data:font/woff2;base64,@FONT@) format("woff2");font-weight:700;font-display:block}
+:root{--mat:#c6cfc4;--ink:#14233c;--quiet:#46554c;--blue:#17386f;--gold:#f0cb86;--line:#8d9b90;--key:#dde4da}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--mat);color:var(--ink);font:16px/1.55 ui-sans-serif,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+#stage{position:relative;height:min(68svh,760px);min-height:340px}
+#gl{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab;outline-offset:-3px}
+#lang{position:absolute;top:10px;right:10px}
+h1{position:absolute;left:18px;top:14px;margin:0;max-width:min(11em,60%);font:700 clamp(20px,2.7vw,33px)/1.18 Dial,serif;pointer-events:none;text-wrap:balance;word-break:auto-phrase;transition:opacity .5s}h1.off{opacity:0}
+#card{position:absolute;left:14px;bottom:12px;max-width:min(330px,82vw);background:#eef2ec;border:1px solid var(--line);border-radius:4px;padding:9px 13px;font-size:14.5px}#card b{display:block;color:var(--blue)}
+button{font:inherit;color:inherit;border:1px solid var(--line);border-radius:5px;background:var(--key);padding:8px 13px;min-height:42px;cursor:pointer}
+button:hover{background:#ebf0e9}
+button[aria-pressed=true]{background:var(--blue);color:var(--gold);border-color:var(--blue)}
+:focus-visible{outline:3px solid #b0781a;outline-offset:2px}
+main{max-width:780px;margin:0 auto;padding:12px 16px 56px}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:10px 0}
+#clock{text-align:center;margin:14px 0 18px}
+#time{font:700 40px/1.1 Dial,serif;font-variant-numeric:tabular-nums}
+#say{min-height:1.55em;color:var(--quiet);margin:2px auto 0}
+fieldset{border:0;padding:0;margin:14px 0;min-width:0}legend{padding:0;margin:0 auto 6px;color:var(--quiet);font-size:14.5px}fieldset .row{margin:0}
+#hold{touch-action:none;user-select:none;-webkit-user-select:none}
+h2{font:700 25px/1.25 Dial,serif;margin:46px 0 8px;text-wrap:balance}
+p{margin:8px 0;max-width:66ch}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:right;font-weight:400}th:first-child,td:first-child{text-align:left}thead th{color:var(--quiet);font-size:14px;vertical-align:bottom}
+#mo{display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:22px;align-items:center;margin:16px 0}#motor{width:100%;aspect-ratio:1;display:block}
+.k{display:flex;gap:10px;align-items:center;margin:6px 0}.k i{flex:none;width:30px;border-radius:9px}.k1 i{height:11px;background:var(--blue)}.k2 i{height:4px;background:#c58a24}
+.quiet{color:var(--quiet);font-size:14.5px}a{color:#123a7a}
+@media (max-width:560px){#stage{height:62svh}h1{max-width:62%}#looks{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin:2px -16px 12px;padding:4px 16px;scrollbar-width:none}#looks button{flex:none}main{padding-top:6px}#mo{grid-template-columns:120px 1fr;gap:14px}td,th{padding:7px 3px;font-size:15px}}
+</style>
+</head>
+<body>
+<div id="stage">
+<canvas id="gl" tabindex="0" data-a="clock" role="img" aria-label="A large wristwatch made of circuit boards. Tap a part for its name."></canvas>
+<h1 data-t="head">A clock whose gears, hands and motor are circuit boards.</h1>
+<div id="card" hidden></div>
+<button id="lang" lang="ja">日本語</button>
+</div>
+<main>
+<div class="row" id="looks" role="group" data-a="look" aria-label="Look at"><button data-v="all" aria-pressed="true" data-t="v1">Clock</button><button data-v="cage" data-t="v2">Cage</button><button data-v="front" data-t="v3">Front</button><button data-v="side" data-t="v4">Side</button><button data-v="back" data-t="v5">Back</button><button data-v="apart" data-t="v6">Taken apart</button><button data-v="board" data-t="v7">One board</button></div>
+<div id="clock"><div id="time">12:00:00</div><p id="say" role="status"></p></div>
+<fieldset><legend data-t="t1">Turn the crown</legend><div class="row"><button data-c="-60" data-t="c1">− 1 hour</button><button data-c="-1" data-t="c2">− 1 minute</button><button data-c="1" data-t="c3">+ 1 minute</button><button data-c="60" data-t="c4">+ 1 hour</button><button id="now" data-t="now">Set it to now</button></div></fieldset>
+<fieldset><legend data-t="t2">Tease it</legend><div class="row"><button id="hold" aria-pressed="false" data-t="hold">Hold the cage (keep pressing)</button><button id="push" data-t="push">Push the minute hand</button><button id="plug" data-t="plug">Unplug it for an hour</button><button id="forget" data-t="forget">Make it forget everything</button></div></fieldset>
+<fieldset><legend data-t="t3">Time lapse</legend><div class="row"><button data-s="1" aria-pressed="true">×1</button><button data-s="60" aria-pressed="false">×60</button><button data-s="600" aria-pressed="false">×600</button></div></fieldset>
+
+<h2 data-t="h2a">Sixty to one, then twelve to one</h2>
+<p data-t="p1">Only the cage is driven, one turn a minute. Teeth do all the rest.</p>
+<table><thead><tr><th></th><th data-t="th1">Teeth</th><th data-t="th2">One turn in</th><th data-t="th3">Turns since twelve</th></tr></thead><tbody>
+<tr><td data-t="w0">Cage</td><td>10</td><td data-t="r0">1 minute</td><td data-w></td></tr>
+<tr><td data-t="w1">Third wheel</td><td>75 + 10</td><td data-t="r1">7½ minutes</td><td data-w></td></tr>
+<tr><td data-t="w2">Centre wheel, minute hand</td><td>80 + 12</td><td data-t="r2">1 hour</td><td data-w></td></tr>
+<tr><td data-t="w3">Minute wheel</td><td>36 + 10</td><td data-t="r3">3 hours</td><td data-w></td></tr>
+<tr><td data-t="w4">Hour wheel, hour hand</td><td>40</td><td data-t="r4">12 hours</td><td data-w></td></tr></tbody></table>
+<p data-t="p2">10 : 75 and 10 : 80 make sixty to one. 12 : 36 and 10 : 40 make twelve to one. When the cage has turned 720 times, the hour hand has gone round once.</p>
+
+<h2 data-t="h2b">The motor is drawn in the board</h2>
+<p data-t="p3">On the front and on the back of the large board there is one line of copper each, 3.4 m long, wound like a maze. The ten magnets of the cage turn 1.1 mm above them. The program turns the pull of the current little by little, and the magnets follow.</p>
+<div id="mo"><canvas id="motor" aria-hidden="true"></canvas><div><div class="k k1"><i></i><span data-t="k1">Where the current pulls</span></div><div class="k k2"><i></i><span data-t="k2">Where the magnets are, as the sensors see it</span></div><p data-t="p4">Hold the cage, and the two come apart. After 0.2 seconds the program notices, and lets go.</p></div></div>
+
+<h2 data-t="h2c">One board becomes a clock</h2>
+<p data-t="p5">Gears, hands, dial and strap: 38 pieces break out of a single circuit board of 250 × 445 mm. What you see on them here are the files for the factory. The little wheels in the round window only roll along; the hands do not need them.</p>
+<p class="quiet" data-t="p6">The board has not been made yet. The hands are moved by the same program as on the board; weight and friction are calculated. The real hands should run two minutes a second, too. There is no part in it that ticks, as a mechanical watch has. It makes no sound. This page sends nothing to anybody.</p>
+<p><a href="https://github.com/harukaappscreate/retro-geartrain-720" data-t="files">Files and details on GitHub</a></p>
+</main>
+<script>@APP@</script>
+</body>
+</html>

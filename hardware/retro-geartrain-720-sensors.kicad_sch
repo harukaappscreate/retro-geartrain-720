@@ -1,0 +1,1876 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "e634d838-606b-47fb-99c1-a9109784b658")
+  (paper "A3")
+  (title_block
+    (title "RETRO GEARTRAIN 720 - Sensors")
+    (date "2026-12-28")
+    (rev "0.1")
+    (company "haruka_apps")
+    (comment 1 "Not built, not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols
+    (symbol "GearParts:DRV5055A1xDBZxQ1"
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 2.54 12.7 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "DRV5055A1xDBZxQ1"
+        (at 2.54 10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "GearParts:SOT-23"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv5055-q1.pdf"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "Automotive Ratiometric Linear Hall Effect Sensor AEC-Q100"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "100 mV/mT,±21-mT, 20-kHz, 3.3/5V, SOT-23"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "SOT?23*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "DRV5055A1xDBZxQ1_1_1"
+        (rectangle
+          (start -5.08 7.62)
+          (end 5.08 -7.62)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (pin power_in line
+          (at -2.54 10.16 270)
+          (length 2.54)
+          (name "VCC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 7.62 0 180)
+          (length 2.54)
+          (name "OUT"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -2.54 -10.16 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "power:GND"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "GearParts:C"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0.254))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "GearParts:R"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "GearParts:MountingHole_Pad"
+      (pin_numbers hide)
+      (pin_names
+        (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "H"
+        (at 0 6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "MountingHole_Pad"
+        (at 0 4.445 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "mounting hole"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Mounting Hole with connection"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "MountingHole*Pad*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "MountingHole_Pad_0_1"
+        (circle
+          (center 0 1.27)
+          (radius 1.27)
+          (stroke
+            (width 1.27)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "MountingHole_Pad_1_1"
+        (pin passive line
+          (at 0 -2.54 90)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))))
+  (text "Two sensors read the magnets of the cage (60 electrical degrees apart), one reads the mark of the minute wheel"
+    (at 24.86 35.48 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "827f46f4-6173-4333-b2ab-789627398fdd"))
+  (polyline
+    (pts
+      (xy 22.86 30.48)
+      (xy 223.36 30.48)
+      (xy 223.36 86.3)
+      (xy 22.86 86.3)
+      (xy 22.86 30.48))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "8cea640f-cbee-4856-9445-3f962d5c0280"))
+  (text "The mark of the hour wheel is read on the dial, another board. Three of the five pillars carry its wires"
+    (at 24.86 95.3 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "095f5a18-f2d3-46a4-accd-8e0394ff4a8d"))
+  (polyline
+    (pts
+      (xy 22.86 90.3)
+      (xy 308.188 90.3)
+      (xy 308.188 160.42)
+      (xy 22.86 160.42)
+      (xy 22.86 90.3))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "85c4f4f2-3f2c-4478-adca-707c5e73a6bc"))
+  (symbol
+    (lib_id "GearParts:DRV5055A1xDBZxQ1")
+    (at 35.56 62.23 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "10952802-b533-43b4-a451-b5aa131f5687")
+    (property "Reference" "U7"
+      (at 33.02 53.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "cage A, DRV5055A3"
+      (at 40.56 72.89 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:SOT-23"
+      (at 35.56 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 35.56 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "DRV5055A3QDBZR"
+      (at 35.56 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "96758d4f-79d4-4801-b412-08763e7d1518"))
+    (pin "2"
+      (uuid "4d0cf6fb-6f08-41e4-9ace-f926898c4763"))
+    (pin "3"
+      (uuid "a8ee7cea-d655-44f8-8fa9-f212f932a28d"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "U7")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 33.02 52.07)
+      (xy 33.02 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b62e91df-8da5-412d-a103-58e80b0b8643"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 33.02 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "5ab1896d-f21d-40e1-91b4-1d4fcd80b5b9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 33.02 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 43.18 62.23)
+      (xy 45.72 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "07ce3ec5-6aab-49f6-9e1e-bed2433a1c1d"))
+  (global_label "HALL_A"
+    (shape bidirectional)
+    (at 45.72 62.23 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "0a49ad68-b0a5-4ca6-aa9d-09c4244abeb9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 45.72 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 33.02 72.39)
+      (xy 33.02 74.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f12fee6c-3b34-4756-8f49-204b514809c1"))
+  (symbol
+    (lib_id "power:GND")
+    (at 33.02 74.93 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "834bf97f-322a-4476-8629-938604f8a27e")
+    (property "Reference" "#PWR_SENSE_01"
+      (at 33.02 80.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 33.02 78.73 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 33.02 74.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 33.02 74.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "458194de-6084-484b-b001-02e8f7ef391e"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "#PWR_SENSE_01")
+          (unit 1)))))
+  (symbol
+    (lib_id "GearParts:DRV5055A1xDBZxQ1")
+    (at 73.66 62.23 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3236f2ed-d327-4349-b955-fcbd0902c455")
+    (property "Reference" "U8"
+      (at 71.12 53.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "cage B, DRV5055A3"
+      (at 78.66 72.89 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:SOT-23"
+      (at 73.66 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 73.66 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "DRV5055A3QDBZR"
+      (at 73.66 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a1e96ff5-faed-4057-a6b2-bfc5b6da7733"))
+    (pin "2"
+      (uuid "9a5f80f0-df5d-41cd-9719-abf3f67fca78"))
+    (pin "3"
+      (uuid "c16c54a8-bd96-4d6f-82be-2f49ca9aad8d"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "U8")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 71.12 52.07)
+      (xy 71.12 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "de0755fc-87ee-4f67-ae07-481c73cab1e1"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 71.12 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "61132d31-b494-4216-9682-60a04f168d2a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 71.12 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 81.28 62.23)
+      (xy 83.82 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "38951a2d-8f9d-4d88-b87f-caa83b3bb8e3"))
+  (global_label "HALL_B"
+    (shape bidirectional)
+    (at 83.82 62.23 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "5a35cef4-5a00-470d-8c78-ce7680c611e8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 83.82 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 71.12 72.39)
+      (xy 71.12 74.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f18b6b6b-dde9-4e9a-bdb8-67ddcfdd4550"))
+  (symbol
+    (lib_id "power:GND")
+    (at 71.12 74.93 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "631fae84-9b04-47d4-b14c-4603c860466f")
+    (property "Reference" "#PWR_SENSE_02"
+      (at 71.12 80.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 71.12 78.73 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 71.12 74.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 71.12 74.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "b5860113-a726-4082-a07b-479eb2bd179e"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "#PWR_SENSE_02")
+          (unit 1)))))
+  (symbol
+    (lib_id "GearParts:DRV5055A1xDBZxQ1")
+    (at 110.49 62.23 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "148adbd4-d34d-4631-bbd5-e22bb3c1649a")
+    (property "Reference" "U9"
+      (at 107.95 53.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "minute mark, DRV5055A1"
+      (at 115.49 72.89 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:SOT-23"
+      (at 110.49 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 110.49 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "DRV5055A1QDBZR"
+      (at 110.49 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "44ace697-f18a-4e58-bf63-4f285c48a731"))
+    (pin "2"
+      (uuid "3dbcb041-558c-4229-937f-b296ffd3adcf"))
+    (pin "3"
+      (uuid "b9cc3cf0-c86e-4b5b-80a9-fda2031941be"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "U9")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 107.95 52.07)
+      (xy 107.95 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c6d82f7e-99b5-4090-80b0-ec8b5e606e0c"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 107.95 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "84b3fc6d-2a8d-4f30-a7fa-c638ddf2b3e8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 107.95 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 118.11 62.23)
+      (xy 120.65 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9a7bf157-ee9a-4b78-bd9f-e8f53b6b531c"))
+  (global_label "HALL_MIN"
+    (shape bidirectional)
+    (at 120.65 62.23 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "73a06bc2-180a-4091-804b-28e2ccf72763")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 120.65 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 107.95 72.39)
+      (xy 107.95 74.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1d975f31-b5d7-4178-84b8-c509631c0109"))
+  (symbol
+    (lib_id "power:GND")
+    (at 107.95 74.93 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "2cdbe88e-feb1-4ec7-a6a0-ee1ac66954a8")
+    (property "Reference" "#PWR_SENSE_03"
+      (at 107.95 80.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 107.95 78.73 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 107.95 74.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 107.95 74.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f3f4d530-065a-4bd8-9ff7-afd782ffdcfc"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "#PWR_SENSE_03")
+          (unit 1)))))
+  (symbol
+    (lib_id "GearParts:C")
+    (at 151.13 55.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ab67d185-367a-4f7a-8631-76bc9826c270")
+    (property "Reference" "C18"
+      (at 154.432 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 154.432 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:C_0603_1608Metric"
+      (at 151.13 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 151.13 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 151.13 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "cfd92eb2-46c8-45e9-9247-2420d81a43eb"))
+    (pin "2"
+      (uuid "294e3150-70db-41d2-8b0d-813d522b8bc7"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "C18")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 52.07)
+      (xy 151.13 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "dc1f33f6-7493-4695-95e8-768dade1d5ea"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 151.13 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "deadb0e6-3bb5-470d-9493-18834684c012")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 151.13 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 151.13 59.69)
+      (xy 151.13 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c08e64ca-7166-41d4-a057-a74339c8fcf2"))
+  (symbol
+    (lib_id "power:GND")
+    (at 151.13 62.23 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "1075a9b2-0e6b-4155-9100-24aeed41d454")
+    (property "Reference" "#PWR_SENSE_04"
+      (at 151.13 68.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 151.13 66.03 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 151.13 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 151.13 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "19d492d0-2d7f-43c6-9df4-e8e71ea8cf1c"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "#PWR_SENSE_04")
+          (unit 1)))))
+  (symbol
+    (lib_id "GearParts:C")
+    (at 171.45 55.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9b89e1f2-4a95-4311-a0aa-b9f84a9195f2")
+    (property "Reference" "C19"
+      (at 174.752 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 174.752 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:C_0603_1608Metric"
+      (at 171.45 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 171.45 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 171.45 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "0b3c2d38-e98d-4d21-8875-074166bb23cb"))
+    (pin "2"
+      (uuid "947a4d21-b3f3-4887-87fc-b39c8c94a3bf"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "C19")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 171.45 52.07)
+      (xy 171.45 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0590e6e3-934b-476e-b5ac-650023612d32"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 171.45 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "5a7fcf50-d2a6-485c-8c3d-19bc37c5f9cb")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 171.45 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 171.45 59.69)
+      (xy 171.45 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b1c201fa-9730-4f40-ad88-7889fd5aef29"))
+  (symbol
+    (lib_id "power:GND")
+    (at 171.45 62.23 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "c6e655f8-a730-49bf-b55b-ef73c6ad5c93")
+    (property "Reference" "#PWR_SENSE_05"
+      (at 171.45 68.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 171.45 66.03 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 171.45 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 171.45 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "dc013bd9-1fa2-41b3-a5a5-4a9879bb3418"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "#PWR_SENSE_05")
+          (unit 1)))))
+  (symbol
+    (lib_id "GearParts:C")
+    (at 190.5 55.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "aee5134f-b6d7-4a3e-b70b-0169a6dd92b4")
+    (property "Reference" "C20"
+      (at 193.802 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 193.802 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:C_0603_1608Metric"
+      (at 190.5 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 190.5 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 190.5 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "12a630ec-72dc-4c07-8bce-6c3d494631fb"))
+    (pin "2"
+      (uuid "0e0da90b-a9fa-4383-991e-2f94bd9b7907"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "C20")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 190.5 52.07)
+      (xy 190.5 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c634c5ee-4c4e-41c1-b29e-b393115d1b32"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 190.5 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "70b97bb9-7582-40a4-a32b-2f960e6d814a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 190.5 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 190.5 59.69)
+      (xy 190.5 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f6dc3cc0-9a7a-42e2-b574-20dc2b6fe41f"))
+  (symbol
+    (lib_id "power:GND")
+    (at 190.5 62.23 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "63818f13-cbe7-45bf-85d4-21dab1d14227")
+    (property "Reference" "#PWR_SENSE_06"
+      (at 190.5 68.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 190.5 66.03 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 190.5 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 190.5 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "cdd04c45-43bf-4b9a-b49f-1ed23840db3a"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "#PWR_SENSE_06")
+          (unit 1)))))
+  (symbol
+    (lib_id "GearParts:R")
+    (at 31.75 121.92 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9d59d21e-5413-4b3b-a5f0-47ecd73653f8")
+    (property "Reference" "R13"
+      (at 34.036 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100R"
+      (at 34.036 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:R_0603_1608Metric"
+      (at 31.75 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 31.75 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0603FR-07100RL"
+      (at 31.75 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "9ed98dd7-eb44-4f86-be25-52b6565e83a6"))
+    (pin "2"
+      (uuid "1544aa1d-13fb-4579-b465-1fdd0c08ebfa"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "R13")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 31.75 118.11)
+      (xy 31.75 115.57))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "71112ce0-5748-4c0d-a97c-64ad1d6da91b"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 31.75 115.57 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "00667742-c5cf-433a-bab0-482e4855d180")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 31.75 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 31.75 125.73)
+      (xy 31.75 128.27))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f3505a4e-51f5-4143-a59c-f402211b170b"))
+  (label "3V3_PIL"
+    (at 31.75 128.27 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "2028058f-75a1-4351-90fd-5bafd7d36569"))
+  (symbol
+    (lib_id "GearParts:R")
+    (at 49.53 121.92 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c0a4b3d3-e877-44f7-9330-b1499ac7b59b")
+    (property "Reference" "R14"
+      (at 51.816 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1k"
+      (at 51.816 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:R_0603_1608Metric"
+      (at 49.53 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 49.53 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0603FR-071KL"
+      (at 49.53 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "83065b28-5d85-4bfd-84d9-52e55312da58"))
+    (pin "2"
+      (uuid "3b1e5426-ff39-4ae3-bc8f-3288d671de55"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "R14")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 49.53 118.11)
+      (xy 49.53 115.57))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4d5d3dea-295d-42fb-9d87-6f2f367a7ee8"))
+  (label "HOUR_PIL"
+    (at 49.53 115.57 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "1606b4a2-9801-4290-bf28-f43fb67256aa"))
+  (wire
+    (pts
+      (xy 49.53 125.73)
+      (xy 49.53 128.27))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bfa1e55e-2f20-45c4-969e-a9b26c8d12d8"))
+  (global_label "HALL_HOUR"
+    (shape bidirectional)
+    (at 49.53 128.27 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "4f7ded9c-8a7a-42b3-9750-754ea2958cf1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 49.53 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (symbol
+    (lib_id "GearParts:MountingHole_Pad")
+    (at 64.77 115.57 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "20de664f-7dde-4c72-84ed-36a00259efbd")
+    (property "Reference" "H1"
+      (at 66.04 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "pillar GND"
+      (at 66.04 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:Pillar_M3"
+      (at 64.77 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 64.77 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "9f356a3d-4b74-4b85-812d-78600067772a"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "H1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 64.77 118.11)
+      (xy 64.77 120.65))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0c3fa8fc-d614-44f0-b4ae-b0427b9c09d9"))
+  (symbol
+    (lib_id "power:GND")
+    (at 64.77 120.65 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "c6cb6a34-bd07-4cbc-a723-2ceaa85bb8f3")
+    (property "Reference" "#PWR_SENSE_07"
+      (at 64.77 126.65 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 64.77 124.45 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 64.77 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 64.77 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "fd60aa9c-9848-4dcf-8d85-ddd584e5f348"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "#PWR_SENSE_07")
+          (unit 1)))))
+  (symbol
+    (lib_id "GearParts:MountingHole_Pad")
+    (at 88.9 115.57 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "0f399899-0330-4fff-b6aa-fe2c833dd714")
+    (property "Reference" "H2"
+      (at 90.17 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "pillar 3V3"
+      (at 90.17 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:Pillar_M3"
+      (at 88.9 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 88.9 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "2d3bc5ce-dbab-4945-8290-1cc62bedfa01"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "H2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 88.9 118.11)
+      (xy 88.9 120.65))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7155eb26-2ce9-4101-ac1d-6f4d15add7ff"))
+  (label "3V3_PIL"
+    (at 88.9 120.65 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "e7b4c101-ae69-4415-94ea-1045987ade5a"))
+  (symbol
+    (lib_id "GearParts:MountingHole_Pad")
+    (at 111.76 115.57 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "14b0ad69-06a7-4c7c-b147-fb279b403ccd")
+    (property "Reference" "H3"
+      (at 113.03 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "pillar HOUR"
+      (at 113.03 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:Pillar_M3"
+      (at 111.76 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 111.76 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "46ac93af-de30-4c47-add7-4e6f7d387d5a"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "H3")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 111.76 118.11)
+      (xy 111.76 120.65))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bbe0f852-94db-46df-a60b-fafade6c82f9"))
+  (label "HOUR_PIL"
+    (at 111.76 120.65 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "cc3229ea-6662-4db3-9ba7-5c4819053836"))
+  (symbol
+    (lib_id "GearParts:MountingHole_Pad")
+    (at 135.89 115.57 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "72d0a725-b457-4098-94d8-d15d945e54b4")
+    (property "Reference" "H4"
+      (at 137.16 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "pillar on the dial GND"
+      (at 137.16 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:Pillar_M3"
+      (at 135.89 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 135.89 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f4bd2512-62f5-4a2b-ad42-193e2e04c18b"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "H4")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 135.89 118.11)
+      (xy 135.89 120.65))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7e4c0d5d-c72c-4a4c-adf3-b7d33e19f2e1"))
+  (global_label "GND_DIAL"
+    (shape bidirectional)
+    (at 135.89 120.65 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "4f5d6399-cf81-4ba7-b281-8ca9c99fa672")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 135.89 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (symbol
+    (lib_id "GearParts:MountingHole_Pad")
+    (at 172.72 115.57 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "01d3336b-7bc5-4f0c-b1e4-53fc8a01cf12")
+    (property "Reference" "H5"
+      (at 173.99 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "pillar on the dial 3V3"
+      (at 173.99 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:Pillar_M3"
+      (at 172.72 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 172.72 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "7d1ac43e-dc60-4c2c-b842-c877769849a7"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "H5")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 172.72 118.11)
+      (xy 172.72 120.65))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "74d2ed8b-a1fd-430b-a089-c3998838043d"))
+  (global_label "3V3_DIAL"
+    (shape bidirectional)
+    (at 172.72 120.65 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "73e6c376-43a1-423d-b7cd-f7828cc7dffb")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 172.72 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (symbol
+    (lib_id "GearParts:MountingHole_Pad")
+    (at 210.82 115.57 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "ee7ef4e3-42a0-4bfe-b0ad-736f6a66bd03")
+    (property "Reference" "H6"
+      (at 212.09 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "pillar on the dial HOUR"
+      (at 212.09 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:Pillar_M3"
+      (at 210.82 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 210.82 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "0ee006bb-4bc7-4f0e-aded-00eb6b19af0f"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "H6")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 210.82 118.11)
+      (xy 210.82 120.65))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d481d45d-09f1-4cc6-ad51-60bc31823e85"))
+  (label "HOUR_DIAL"
+    (at 210.82 120.65 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "47fd07a3-d296-47cd-b35e-f270c17b1258"))
+  (symbol
+    (lib_id "GearParts:DRV5055A1xDBZxQ1")
+    (at 254 128.27 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c821849a-4660-40b2-b68d-8fd452a33063")
+    (property "Reference" "U10"
+      (at 251.46 119.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "hour mark, DRV5055A1"
+      (at 259 138.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:SOT-23"
+      (at 254 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 254 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "DRV5055A1QDBZR"
+      (at 254 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "4fc860e6-b48a-4e94-87ca-22c926bcd1fd"))
+    (pin "2"
+      (uuid "d87b4c0d-9822-452f-ae25-da93421a73b9"))
+    (pin "3"
+      (uuid "4e910c0d-3af3-4aa9-843b-3f16ba5606ca"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "U10")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 251.46 118.11)
+      (xy 251.46 115.57))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0e4c54da-7617-4139-b3a9-2693e4c36cd1"))
+  (global_label "3V3_DIAL"
+    (shape bidirectional)
+    (at 251.46 115.57 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "cc528c67-aafa-4f56-b470-8d3bbe46afe7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 251.46 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 261.62 128.27)
+      (xy 264.16 128.27))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6df841a0-0c77-4d47-8e6d-a22a03e7ac84"))
+  (label "HOUR_DIAL"
+    (at 264.16 128.27 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "578442dd-5e97-4975-8c17-3ee3bc8b3388"))
+  (wire
+    (pts
+      (xy 251.46 138.43)
+      (xy 251.46 140.97))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "35b9ca16-2abf-4862-86ac-cec7806c30e3"))
+  (global_label "GND_DIAL"
+    (shape bidirectional)
+    (at 251.46 140.97 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "663982c3-afe5-4296-bea5-b67360afdf54")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 251.46 140.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (symbol
+    (lib_id "GearParts:C")
+    (at 292.1 121.92 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3c1fbc66-2740-4076-a893-88bf444ac27c")
+    (property "Reference" "C21"
+      (at 295.402 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 295.402 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "GearParts:C_0603_1608Metric"
+      (at 292.1 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 292.1 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 292.1 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "ce58f3e3-0971-4ad9-b898-1b49a781ac1f"))
+    (pin "2"
+      (uuid "a9304d02-eab4-4df5-a745-6184a73507f1"))
+    (instances
+      (project "retro-geartrain-720"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/eeb1c97e-fe19-42a2-85b9-4cdffe55088b"
+          (reference "C21")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 292.1 118.11)
+      (xy 292.1 115.57))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "01164f51-82fb-43b2-9bae-aa4e7074a540"))
+  (global_label "3V3_DIAL"
+    (shape bidirectional)
+    (at 292.1 115.57 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "6942f66b-5201-4e09-8c58-95991e789784")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 292.1 115.57 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 292.1 125.73)
+      (xy 292.1 128.27))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e4e8ce9a-ad1b-4bb0-86a7-7ef6620be0f8"))
+  (global_label "GND_DIAL"
+    (shape bidirectional)
+    (at 292.1 128.27 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "c3037cea-6873-4858-ac9a-0afd101be4ff")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 292.1 128.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (text "Magnet sensors: the cage, the minute wheel, the hour wheel"
+    (at 22.86 22.86 0)
+    (effects
+      (font
+        (size 2.2 2.2) bold)
+      (justify left bottom))
+    (uuid "854cb396-1515-4923-8a83-101dd83e7bd4")))

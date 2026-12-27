@@ -1,0 +1,15 @@
+[package]
+name = "geartrain-web"
+description = "RETRO GEARTRAIN 720 in a browser"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib"]
+test = false
+doctest = false
+
+[dependencies]
+geartrain-movement = { path = "../movement" }
+geartrain-bench = { path = "../bench" }

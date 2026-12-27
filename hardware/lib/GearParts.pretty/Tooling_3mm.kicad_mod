@@ -1,0 +1,28 @@
+(footprint "Tooling_3mm"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Tooling hole on the frame")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 34e8cc09-f427-492e-b2a0-451cf20b627e))
+  (fp_text value "Tooling_3mm"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp baa44cec-980a-4677-a35e-f076507a8c2b))
+  (pad "" np_thru_hole circle
+    (at 0 0)
+    (size 3 3)
+    (drill 3)
+    (layers "*.Cu" "*.Mask")
+    (tstamp d72c4629-e414-467f-b27b-f00851d4325d)))

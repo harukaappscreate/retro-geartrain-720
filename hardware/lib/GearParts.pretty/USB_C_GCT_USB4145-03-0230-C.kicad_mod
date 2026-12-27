@@ -1,0 +1,209 @@
+(footprint "USB_C_GCT_USB4145-03-0230-C"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "USB-C receptacle, USB 2.0, 16 contacts, vertical, 7.46 mm high, shell stakes of 2.30 mm for boards of 1.6 mm. GCT USB4145-03-0230-C")
+  (attr smd)
+  (fp_text reference "REF**"
+    (at 0 -3.4)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp bbb41e49-41be-437d-87b1-eea162cf150e))
+  (fp_text value "USB_C_GCT_USB4145-03-0230-C"
+    (at 0 3.4)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp eecedde6-a7b0-4a1c-bca5-45045a0e2804))
+  (pad "A1" smd rect
+    (at -2.75 -1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 1c830ec9-4015-433e-99a7-bcb84db70b73))
+  (pad "A4" smd rect
+    (at -1.25 -1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 0cf4d087-8746-4d9d-aa40-b320ba6f2b2c))
+  (pad "A5" smd rect
+    (at -0.75 -1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 49a2ef76-3a74-4dbf-adec-9f44fa66e8c7))
+  (pad "A6" smd rect
+    (at -0.25 -1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 3bb117f5-47a6-4ff5-b6d0-1fc948d13f63))
+  (pad "A7" smd rect
+    (at 0.25 -1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 10d2a9cd-edde-465c-8903-3efc1760030e))
+  (pad "A8" smd rect
+    (at 0.75 -1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp fa5b4dd6-23ba-48c7-8fa5-fb6631b071bc))
+  (pad "A9" smd rect
+    (at 1.25 -1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 43d04d77-14f4-4f95-8d20-c16e33f7b47e))
+  (pad "A12" smd rect
+    (at 2.75 -1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 947dcd96-9596-48d5-9a3d-9f7dbfd90e43))
+  (pad "B12" smd rect
+    (at -2.75 1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp a5603a47-b518-4a86-a52c-fa3ed79188c5))
+  (pad "B9" smd rect
+    (at -1.25 1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 31f208a9-ddeb-4056-a7b3-db1ae3484728))
+  (pad "B8" smd rect
+    (at -0.75 1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 0c581b5a-0f45-4148-9560-f8b152e6813a))
+  (pad "B7" smd rect
+    (at -0.25 1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp b617be56-e03b-4499-bbec-5085ba47425f))
+  (pad "B6" smd rect
+    (at 0.25 1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 4610aaac-143d-4d94-9ba6-24e82f270b9b))
+  (pad "B5" smd rect
+    (at 0.75 1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 61dbc849-cc4b-4cad-98d4-3caa2fb0acb2))
+  (pad "B4" smd rect
+    (at 1.25 1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 59095ce6-6171-434a-a92a-60b2514bf8b5))
+  (pad "B1" smd rect
+    (at 2.75 1.485)
+    (size 0.3 1.15)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 023b9995-0641-4d03-b78e-b8190eade42d))
+  (pad "" np_thru_hole circle
+    (at -4 0)
+    (size 0.71 0.71)
+    (drill 0.71)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 32585fa1-15c5-4610-9e9c-943e789b9670))
+  (pad "" np_thru_hole oval
+    (at 4 0)
+    (size 1.01 0.71)
+    (drill oval 1.01 0.71)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 19ad085c-1c0a-4f78-801a-0733b3e2b372))
+  (pad "S1" thru_hole oval
+    (at -4 -1.43)
+    (size 1.6 1.1)
+    (drill oval 1.1 0.6)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 9844bda3-c7dc-4019-83de-6a15a647361d))
+  (pad "S1" thru_hole oval
+    (at -4 1.43)
+    (size 1.6 1.1)
+    (drill oval 1.1 0.6)
+    (layers "*.Cu" "*.Mask")
+    (tstamp ce8de767-95af-42e0-b853-f186592d03a3))
+  (pad "S1" thru_hole oval
+    (at 4 -1.43)
+    (size 1.6 1.1)
+    (drill oval 1.1 0.6)
+    (layers "*.Cu" "*.Mask")
+    (tstamp c49bccae-8368-46f8-b8e5-49dc19f63d30))
+  (pad "S1" thru_hole oval
+    (at 4 1.43)
+    (size 1.6 1.1)
+    (drill oval 1.1 0.6)
+    (layers "*.Cu" "*.Mask")
+    (tstamp de5c70a6-1881-43fe-9011-9e2cce48d2d7))
+  (fp_line
+    (start -4.47 -1.58)
+    (end 4.47 -1.58)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp a291984f-7869-4f69-9b83-c3c10730aa96))
+  (fp_line
+    (start 4.47 -1.58)
+    (end 4.47 1.58)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp d886cd0f-52f9-4b78-abe2-bfac16c42eb2))
+  (fp_line
+    (start 4.47 1.58)
+    (end -4.47 1.58)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 1cb0e261-5ba2-4a64-86c4-90538a93ee22))
+  (fp_line
+    (start -4.47 1.58)
+    (end -4.47 -1.58)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp e3ae20fe-10c6-4fb7-ad39-5fe6434a5e3d))
+  (fp_line
+    (start -5.3 -2.75)
+    (end 5.3 -2.75)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp ef29d2f5-3ad4-4a47-ad82-b7858eee42ef))
+  (fp_line
+    (start 5.3 -2.75)
+    (end 5.3 2.75)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 73e02004-a7da-44f0-99da-80e84b0ddbe8))
+  (fp_line
+    (start 5.3 2.75)
+    (end -5.3 2.75)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp c88bca95-2719-44bc-8c05-f56e1fc4fc37))
+  (fp_line
+    (start -5.3 2.75)
+    (end -5.3 -2.75)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp f67fff6f-1bec-4164-a4a8-194e71b5a220))
+  (model "${KIPRJMOD}/lib/GearParts.3dshapes/USB4145.wrl"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

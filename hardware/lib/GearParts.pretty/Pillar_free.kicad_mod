@@ -1,0 +1,28 @@
+(footprint "Pillar_free"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Hole of 3.1 mm with a gold ring on both sides, for a pillar that carries no wire")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -4.6)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 6071f713-2e88-4e08-b329-db51f933b615))
+  (fp_text value "Pillar_free"
+    (at 0 4.6)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 4fb9bbd2-1ed3-4e8f-955b-cfb6d70ca637))
+  (pad "" thru_hole circle
+    (at 0 0)
+    (size 7.2 7.2)
+    (drill 3.1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 8833e64f-4655-4103-b4c5-1ac4db033f7f)))

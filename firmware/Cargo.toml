@@ -1,0 +1,40 @@
+[package]
+name = "retro-geartrain-720"
+description = "RETRO GEARTRAIN 720: a clock whose gears, hands and motor are circuit board, on an ESP32-S3"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["haruka_apps"]
+
+[[bin]]
+name = "retro-geartrain-720"
+path = "src/main.rs"
+test = false
+bench = false
+
+[dependencies]
+geartrain-movement = { path = "../software/movement" }
+geartrain-bench = { path = "../software/bench", optional = true }
+esp-hal = { version = "~1.2.2", features = ["esp32s3", "unstable"] }
+esp-bootloader-esp-idf = { version = "0.6.0", features = ["esp32s3"] }
+critical-section = "1.2.0"
+xtensa-lx = "0.13.0"
+
+[features]
+# For the machine that QEMU imitates, and for an ESP32-S3 without this board:
+# the clock runs on an imitated board, much faster than real time.
+bare = ["dep:geartrain-bench"]
+# The real program without its four sensors, also for QEMU, which has no ADC.
+blind = []
+
+[profile.release]
+codegen-units = 1
+debug = 2
+lto = "fat"
+opt-level = 3
+
+[patch.crates-io]
+# Fix split global_asm! in Reset (rustc does not guarantee the order of separate items).
+xtensa-lx-rt = { path = "patches/xtensa-lx-rt" }
+
+[workspace]
